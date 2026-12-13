@@ -1,0 +1,103 @@
+
+/* Basic page styling */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f9;
+  color: #222;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 45px 20px;
+  background: linear-gradient(135deg, #24243e, #302b63, #7b4397);
+  color: white;
+}
+
+header h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+header p {
+  margin-bottom: 25px;
+  color: #e0dcef;
+}
+
+/* Search form */
+#search-form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  max-width: 550px;
+  margin: auto;
+}
+
+#search-input {
+  flex: 1;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+}
+
+button {
+  padding: 14px 22px;
+  background: #ffca5c;
+  color: #24243e;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ffb92e;
+}
+
+/* Main content */
+main {
+  padding: 25px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+#status {
+  text-align: center;
+  color: #666;
+  margin-bottom: 25px;
+}
+
+/* Responsive image grid */
+#results {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+/* Mobile screens */
+@media (max-width: 500px) {
+  header h1 {
+    font-size: 32px;
+  }
+
+  #search-form {
+    flex-direction: column;
+  }
+
+  #search-input,
+  button {
+    width: 100%;
+  }
+
+  main {
+    padding: 15px;
+  }
+}
